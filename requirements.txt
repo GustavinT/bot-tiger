@@ -1,0 +1,15 @@
+selenium==4.21.0
+webdriver-manager==4.0.1
+
+# Para ler emails via IMAP
+imapclient==2.3.1
+pyzmail36==1.0.5
+
+# Caso prefira usar apenas email/imaplib da biblioteca padrão (opcional)
+# email==6.0.0
+
+# IA opcional (se for ampliar depois)
+openai==1.35.0
+
+# Utilidades
+python-dotenv==1.0.1
